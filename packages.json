@@ -1,6 +1,7 @@
 [
   {
     "package": "ggtypst",
-    "url": "https://github.com/Yousa-Mirage/ggtypst"
+    "url": "https://github.com/Yousa-Mirage/ggtypst",
+    "branch" : "*release"
   }
 ]
