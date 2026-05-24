@@ -2,6 +2,11 @@
   {
     "package": "ggtypst",
     "url": "https://github.com/Yousa-Mirage/ggtypst",
-    "branch" : "*release"
+    "branch": "*release"
+  },
+  {
+    "package": "ahocorasick",
+    "url": "https://github.com/Yousa-Mirage/r-ahocorasick",
+    "branch": "*release"
   }
 ]
