@@ -8,5 +8,10 @@
     "package": "ahocorasick",
     "url": "https://github.com/Yousa-Mirage/r-ahocorasick",
     "branch": "*release"
+  },
+  {
+    "package": "jiebaRS",
+    "url": "https://github.com/Yousa-Mirage/jiebaRS",
+    "branch": "*release"
   }
 ]
