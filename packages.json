@@ -13,5 +13,10 @@
     "package": "jiebaRS",
     "url": "https://github.com/Yousa-Mirage/jiebaRS",
     "branch": "*release"
+  },
+  {
+    "package": "cidian",
+    "url": "https://github.com/Yousa-Mirage/r-cidian",
+    "branch": "*release"
   }
 ]
