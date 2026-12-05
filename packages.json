@@ -18,5 +18,10 @@
     "package": "cidian",
     "url": "https://github.com/Yousa-Mirage/r-cidian",
     "branch": "*release"
+  },
+  {
+    "package": "polarsreadstat",
+    "url": "https://github.com/Yousa-Mirage/r-polars-readstat",
+    "branch": "*release"
   }
 ]
